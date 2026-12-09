@@ -1,10 +1,80 @@
 // EmporiumOnline - Catalogo Prodotti
-// Aggiornato automaticamente il 08/12/2026 20:14
+// Aggiornato automaticamente il 09/12/2026 23:19
 // NON modificare manualmente - generato da agent_products.py
 
 window.AMAZON_TAG = "prezzotop08-21";
 
 window.products = [
+  {
+    "id": "idee-regalo-B0CN3XQKPL",
+    "asin": "B0CN3XQKPL",
+    "name": "Gioco da Tavolo Colorato Famiglia Divertente",
+    "category": "idee-regalo",
+    "price": 19.99,
+    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0CN3XQKPL&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
+    "amazonLink": "https://www.amazon.it/dp/B0CN3XQKPL?tag=prezzotop08-21",
+    "clr1": "#34d399",
+    "clr2": "#a78bfa",
+    "offerBadge": true,
+    "importedAt": "2026-12-09T23:19:36.107040",
+    "status": "published"
+  },
+  {
+    "id": "idee-regalo-B0CXKQWNPL",
+    "asin": "B0CXKQWNPL",
+    "name": "Set Regalo Colorato Donna Cura Corpo SPA",
+    "category": "idee-regalo",
+    "price": 19.99,
+    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0CXKQWNPL&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
+    "amazonLink": "https://www.amazon.it/dp/B0CXKQWNPL?tag=prezzotop08-21",
+    "clr1": "#34d399",
+    "clr2": "#a78bfa",
+    "offerBadge": true,
+    "importedAt": "2026-12-09T23:19:37.969158",
+    "status": "published"
+  },
+  {
+    "id": "abbigliamento-B0D3MKQX7P",
+    "asin": "B0D3MKQX7P",
+    "name": "Vestito Donna Floreale Colorato Maniche Lunghe",
+    "category": "abbigliamento",
+    "price": 25.99,
+    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0D3MKQX7P&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
+    "amazonLink": "https://www.amazon.it/dp/B0D3MKQX7P?tag=prezzotop08-21",
+    "clr1": "#a78bfa",
+    "clr2": "#818cf8",
+    "offerBadge": true,
+    "importedAt": "2026-12-09T23:19:39.225920",
+    "status": "published"
+  },
+  {
+    "id": "casa-B0BX7QNKLP",
+    "asin": "B0BX7QNKLP",
+    "name": "Piatto Piano Colorato Ceramica Set 4 Pezzi",
+    "category": "casa",
+    "price": 29.99,
+    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0BX7QNKLP&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
+    "amazonLink": "https://www.amazon.it/dp/B0BX7QNKLP?tag=prezzotop08-21",
+    "clr1": "#38bdf8",
+    "clr2": "#06b6d4",
+    "offerBadge": true,
+    "importedAt": "2026-12-09T23:19:40.593998",
+    "status": "published"
+  },
+  {
+    "id": "casa-B0CF5QWKPN",
+    "asin": "B0CF5QWKPN",
+    "name": "Stampa Arte Colorata Astratta Quadro Camera",
+    "category": "casa",
+    "price": 14.99,
+    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0CF5QWKPN&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
+    "amazonLink": "https://www.amazon.it/dp/B0CF5QWKPN?tag=prezzotop08-21",
+    "clr1": "#38bdf8",
+    "clr2": "#06b6d4",
+    "offerBadge": true,
+    "importedAt": "2026-12-09T23:19:42.416145",
+    "status": "published"
+  },
   {
     "id": "beauty-B09K7Z9NSQ",
     "asin": "B09K7Z9NSQ",
@@ -1333,76 +1403,6 @@ window.products = [
     "clr2": "#f97316",
     "offerBadge": true,
     "importedAt": "2026-11-19T17:16:18.813016",
-    "status": "published"
-  },
-  {
-    "id": "accessori-B0BNXK4QPL",
-    "asin": "B0BNXK4QPL",
-    "name": "Sciarpa Colorata Donna Fantasia Floreale Seta",
-    "category": "accessori",
-    "price": 8.99,
-    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0BNXK4QPL&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
-    "amazonLink": "https://www.amazon.it/dp/B0BNXK4QPL?tag=prezzotop08-21",
-    "clr1": "#34d399",
-    "clr2": "#2dd4bf",
-    "offerBadge": true,
-    "importedAt": "2026-11-18T17:09:08.873675",
-    "status": "published"
-  },
-  {
-    "id": "scarpe-B0D2KXQPFN",
-    "asin": "B0D2KXQPFN",
-    "name": "Maglietta da donna a maniche corte, in cotone, casual, girocollo",
-    "category": "scarpe",
-    "price": 31.99,
-    "image": "https://m.media-amazon.com/images/I/4172E0pJH2L._AC_SX500_.jpg",
-    "amazonLink": "https://www.amazon.it/dp/B0D2KXQPFN?tag=prezzotop08-21",
-    "clr1": "#ff6b9d",
-    "clr2": "#f472b6",
-    "offerBadge": true,
-    "importedAt": "2026-11-18T17:09:11.723811",
-    "status": "published"
-  },
-  {
-    "id": "borse-B0CXQ8NKLP",
-    "asin": "B0CXQ8NKLP",
-    "name": "Pochette Trasparente Colorata Donna",
-    "category": "borse",
-    "price": 14.99,
-    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0CXQ8NKLP&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
-    "amazonLink": "https://www.amazon.it/dp/B0CXQ8NKLP?tag=prezzotop08-21",
-    "clr1": "#fbbf24",
-    "clr2": "#fb923c",
-    "offerBadge": true,
-    "importedAt": "2026-11-18T17:09:13.385671",
-    "status": "published"
-  },
-  {
-    "id": "accessori-B0C8NQ9LVX",
-    "asin": "B0C8NQ9LVX",
-    "name": "Fascia Capelli Colorata Floreale Donna",
-    "category": "accessori",
-    "price": 5.99,
-    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0C8NQ9LVX&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
-    "amazonLink": "https://www.amazon.it/dp/B0C8NQ9LVX?tag=prezzotop08-21",
-    "clr1": "#34d399",
-    "clr2": "#2dd4bf",
-    "offerBadge": true,
-    "importedAt": "2026-11-18T17:09:15.921630",
-    "status": "published"
-  },
-  {
-    "id": "abbigliamento-B0FLCS5FB2",
-    "asin": "B0FLCS5FB2",
-    "name": "Giacca da donna stampata con volant e maniche a 3/4 sul davanti aperto",
-    "category": "abbigliamento",
-    "price": 6.78,
-    "image": "https://m.media-amazon.com/images/I/417uouxPKYL._AC_SX500_.jpg",
-    "amazonLink": "https://www.amazon.it/dp/B0FLCS5FB2?tag=prezzotop08-21",
-    "clr1": "#a78bfa",
-    "clr2": "#818cf8",
-    "offerBadge": true,
-    "importedAt": "2026-11-18T17:09:19.421918",
     "status": "published"
   }
 ];
