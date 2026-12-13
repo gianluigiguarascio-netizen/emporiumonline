@@ -1,10 +1,80 @@
 // EmporiumOnline - Catalogo Prodotti
-// Aggiornato automaticamente il 12/12/2026 23:56
+// Aggiornato automaticamente il 13/12/2026 23:41
 // NON modificare manualmente - generato da agent_products.py
 
 window.AMAZON_TAG = "prezzotop08-21";
 
 window.products = [
+  {
+    "id": "accessori-B0HCPNY44F",
+    "asin": "B0HCPNY44F",
+    "name": "Bracciale in resina multicolore Bracciale con apertura regolabile Gioielli da polso accattivanti per feste e gite Bracci",
+    "category": "accessori",
+    "price": null,
+    "image": "https://m.media-amazon.com/images/I/31q-8qfU7BL._AC_SX500_.jpg",
+    "amazonLink": "https://www.amazon.it/dp/B0HCPNY44F?tag=prezzotop08-21",
+    "clr1": "#34d399",
+    "clr2": "#2dd4bf",
+    "offerBadge": true,
+    "importedAt": "2026-12-13T23:40:06.717496",
+    "status": "published"
+  },
+  {
+    "id": "accessori-B0H26XT6KW",
+    "asin": "B0H26XT6KW",
+    "name": "Set collana e bracciale in perle resina colorata effetto",
+    "category": "accessori",
+    "price": 51.38,
+    "image": "https://m.media-amazon.com/images/I/31pmJ3vN1vL._AC_SX500_.jpg",
+    "amazonLink": "https://www.amazon.it/dp/B0H26XT6KW?tag=prezzotop08-21",
+    "clr1": "#34d399",
+    "clr2": "#2dd4bf",
+    "offerBadge": true,
+    "importedAt": "2026-12-13T23:40:11.273972",
+    "status": "published"
+  },
+  {
+    "id": "accessori-B0HGQ4G6QV",
+    "asin": "B0HGQ4G6QV",
+    "name": "Braccialetti in resina colorata, 7 pezzi",
+    "category": "accessori",
+    "price": null,
+    "image": "https://m.media-amazon.com/images/I/51MG-v0IikL._AC_SX500_.jpg",
+    "amazonLink": "https://www.amazon.it/dp/B0HGQ4G6QV?tag=prezzotop08-21",
+    "clr1": "#34d399",
+    "clr2": "#2dd4bf",
+    "offerBadge": true,
+    "importedAt": "2026-12-13T23:40:15.364366",
+    "status": "published"
+  },
+  {
+    "id": "casa-B0D7XKNQPL",
+    "asin": "B0D7XKNQPL",
+    "name": "Set Bicchieri Colorati Vetro Borosilicato 6 Pz",
+    "category": "casa",
+    "price": 24.99,
+    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0D7XKNQPL&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
+    "amazonLink": "https://www.amazon.it/dp/B0D7XKNQPL?tag=prezzotop08-21",
+    "clr1": "#38bdf8",
+    "clr2": "#06b6d4",
+    "offerBadge": true,
+    "importedAt": "2026-12-13T23:41:25.540704",
+    "status": "published"
+  },
+  {
+    "id": "accessori-B09PW4LMFK",
+    "asin": "B09PW4LMFK",
+    "name": "Parure Bijoux Colorati Donna Collana Orecchini",
+    "category": "accessori",
+    "price": 11.99,
+    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B09PW4LMFK&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
+    "amazonLink": "https://www.amazon.it/dp/B09PW4LMFK?tag=prezzotop08-21",
+    "clr1": "#34d399",
+    "clr2": "#2dd4bf",
+    "offerBadge": true,
+    "importedAt": "2026-12-13T23:41:27.154032",
+    "status": "published"
+  },
   {
     "id": "casa-B0CN8XQKPL",
     "asin": "B0CN8XQKPL",
@@ -1333,76 +1403,6 @@ window.products = [
     "clr2": "#f472b6",
     "offerBadge": true,
     "importedAt": "2026-11-23T20:03:09.090672",
-    "status": "published"
-  },
-  {
-    "id": "idee-regalo-B0BL4XQKWN",
-    "asin": "B0BL4XQKWN",
-    "name": "Puzzle Colorato 1000 Pezzi Paesaggio",
-    "category": "idee-regalo",
-    "price": 14.99,
-    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0BL4XQKWN&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
-    "amazonLink": "https://www.amazon.it/dp/B0BL4XQKWN?tag=prezzotop08-21",
-    "clr1": "#34d399",
-    "clr2": "#a78bfa",
-    "offerBadge": true,
-    "importedAt": "2026-11-22T16:10:04.035708",
-    "status": "published"
-  },
-  {
-    "id": "borse-B09XMKLFVQ",
-    "asin": "B09XMKLFVQ",
-    "name": "Borsello Colorato Donna Tracolla Boho",
-    "category": "borse",
-    "price": 19.99,
-    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B09XMKLFVQ&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
-    "amazonLink": "https://www.amazon.it/dp/B09XMKLFVQ?tag=prezzotop08-21",
-    "clr1": "#fbbf24",
-    "clr2": "#fb923c",
-    "offerBadge": true,
-    "importedAt": "2026-11-22T16:10:05.730150",
-    "status": "published"
-  },
-  {
-    "id": "casa-B0BNYY6CZP",
-    "asin": "B0BNYY6CZP",
-    "name": "Lampada LED Colorata RGB Design Moderno",
-    "category": "casa",
-    "price": 29.99,
-    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0BNYY6CZP&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
-    "amazonLink": "https://www.amazon.it/dp/B0BNYY6CZP?tag=prezzotop08-21",
-    "clr1": "#38bdf8",
-    "clr2": "#06b6d4",
-    "offerBadge": true,
-    "importedAt": "2026-11-22T16:10:07.706971",
-    "status": "published"
-  },
-  {
-    "id": "casa-B0BT6LQPXR",
-    "asin": "B0BT6LQPXR",
-    "name": "Portavasi Colorato Ceramica Set 3 Pezzi",
-    "category": "casa",
-    "price": 21.99,
-    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0BT6LQPXR&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
-    "amazonLink": "https://www.amazon.it/dp/B0BT6LQPXR?tag=prezzotop08-21",
-    "clr1": "#38bdf8",
-    "clr2": "#06b6d4",
-    "offerBadge": true,
-    "importedAt": "2026-11-22T16:10:09.183736",
-    "status": "published"
-  },
-  {
-    "id": "scarpe-B0CF4XWKNQ",
-    "asin": "B0CF4XWKNQ",
-    "name": "Espadrillas Donna Colorate Corda Estate",
-    "category": "scarpe",
-    "price": 23.99,
-    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0CF4XWKNQ&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
-    "amazonLink": "https://www.amazon.it/dp/B0CF4XWKNQ?tag=prezzotop08-21",
-    "clr1": "#ff6b9d",
-    "clr2": "#f472b6",
-    "offerBadge": true,
-    "importedAt": "2026-11-22T16:10:10.565448",
     "status": "published"
   }
 ];
