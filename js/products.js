@@ -1,10 +1,80 @@
 // EmporiumOnline - Catalogo Prodotti
-// Aggiornato automaticamente il 13/12/2026 23:41
+// Aggiornato automaticamente il 15/12/2026 04:54
 // NON modificare manualmente - generato da agent_products.py
 
 window.AMAZON_TAG = "prezzotop08-21";
 
 window.products = [
+  {
+    "id": "abbigliamento-B0H2Y4FZJK",
+    "asin": "B0H2Y4FZJK",
+    "name": "10 Pezzi Colorante in Polvere per Tie-Dye Fai da Te sui Tessuti",
+    "category": "abbigliamento",
+    "price": null,
+    "image": "https://m.media-amazon.com/images/I/41Aq30ZvxJL._AC_SX500_.jpg",
+    "amazonLink": "https://www.amazon.it/dp/B0H2Y4FZJK?tag=prezzotop08-21",
+    "clr1": "#a78bfa",
+    "clr2": "#818cf8",
+    "offerBadge": true,
+    "importedAt": "2026-12-15T04:53:07.107360",
+    "status": "published"
+  },
+  {
+    "id": "abbigliamento-B0HDMZ9KN1",
+    "asin": "B0HDMZ9KN1",
+    "name": "Maglietta a maniche corte da uomo con stampa colorata Tie Dye Abbigliamento estivo Allenamento Casa Viaggi Quotidiani Co",
+    "category": "abbigliamento",
+    "price": null,
+    "image": "https://m.media-amazon.com/images/I/41MHmWSdB+L._AC_SX500_.jpg",
+    "amazonLink": "https://www.amazon.it/dp/B0HDMZ9KN1?tag=prezzotop08-21",
+    "clr1": "#a78bfa",
+    "clr2": "#818cf8",
+    "offerBadge": true,
+    "importedAt": "2026-12-15T04:53:12.035995",
+    "status": "published"
+  },
+  {
+    "id": "borse-B09XMKLFVQ",
+    "asin": "B09XMKLFVQ",
+    "name": "Borsello Colorato Donna Tracolla Boho",
+    "category": "borse",
+    "price": 19.99,
+    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B09XMKLFVQ&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
+    "amazonLink": "https://www.amazon.it/dp/B09XMKLFVQ?tag=prezzotop08-21",
+    "clr1": "#fbbf24",
+    "clr2": "#fb923c",
+    "offerBadge": true,
+    "importedAt": "2026-12-15T04:54:25.786015",
+    "status": "published"
+  },
+  {
+    "id": "casa-B0BNYY6CZP",
+    "asin": "B0BNYY6CZP",
+    "name": "Lampada LED Colorata RGB Design Moderno",
+    "category": "casa",
+    "price": 29.99,
+    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0BNYY6CZP&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
+    "amazonLink": "https://www.amazon.it/dp/B0BNYY6CZP?tag=prezzotop08-21",
+    "clr1": "#38bdf8",
+    "clr2": "#06b6d4",
+    "offerBadge": true,
+    "importedAt": "2026-12-15T04:54:27.774407",
+    "status": "published"
+  },
+  {
+    "id": "idee-regalo-B0D8XKNQPL",
+    "asin": "B0D8XKNQPL",
+    "name": "Set Matite Acquerellabili Colorate 48 Pz Artisti",
+    "category": "idee-regalo",
+    "price": 16.99,
+    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0D8XKNQPL&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
+    "amazonLink": "https://www.amazon.it/dp/B0D8XKNQPL?tag=prezzotop08-21",
+    "clr1": "#34d399",
+    "clr2": "#a78bfa",
+    "offerBadge": true,
+    "importedAt": "2026-12-15T04:54:29.245467",
+    "status": "published"
+  },
   {
     "id": "accessori-B0HCPNY44F",
     "asin": "B0HCPNY44F",
@@ -1333,76 +1403,6 @@ window.products = [
     "clr2": "#a78bfa",
     "offerBadge": true,
     "importedAt": "2026-11-24T19:28:43.625896",
-    "status": "published"
-  },
-  {
-    "id": "beauty-B0BWKQXPNR",
-    "asin": "B0BWKQXPNR",
-    "name": "Glitter Viso Corpo Colorati Festival Make Up",
-    "category": "beauty",
-    "price": 7.99,
-    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0BWKQXPNR&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
-    "amazonLink": "https://www.amazon.it/dp/B0BWKQXPNR?tag=prezzotop08-21",
-    "clr1": "#f472b6",
-    "clr2": "#ec4899",
-    "offerBadge": true,
-    "importedAt": "2026-11-23T20:03:01.590768",
-    "status": "published"
-  },
-  {
-    "id": "casa-B0CXNK4QPL",
-    "asin": "B0CXNK4QPL",
-    "name": "Ombrello Colorato Arcobaleno Antivento Donna",
-    "category": "casa",
-    "price": 15.99,
-    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0CXNK4QPL&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
-    "amazonLink": "https://www.amazon.it/dp/B0CXNK4QPL?tag=prezzotop08-21",
-    "clr1": "#38bdf8",
-    "clr2": "#06b6d4",
-    "offerBadge": true,
-    "importedAt": "2026-11-23T20:03:03.511341",
-    "status": "published"
-  },
-  {
-    "id": "beauty-B0C1QKHMFG",
-    "asin": "B0C1QKHMFG",
-    "name": "Rossetto Colorato Set 12 Toni Brillanti",
-    "category": "beauty",
-    "price": 14.99,
-    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0C1QKHMFG&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
-    "amazonLink": "https://www.amazon.it/dp/B0C1QKHMFG?tag=prezzotop08-21",
-    "clr1": "#f472b6",
-    "clr2": "#ec4899",
-    "offerBadge": true,
-    "importedAt": "2026-11-23T20:03:05.350514",
-    "status": "published"
-  },
-  {
-    "id": "scarpe-B0CG9W3TWN",
-    "asin": "B0CG9W3TWN",
-    "name": "Sandali Gladiatore Donna Colorati Estivi",
-    "category": "scarpe",
-    "price": 21.99,
-    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0CG9W3TWN&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
-    "amazonLink": "https://www.amazon.it/dp/B0CG9W3TWN?tag=prezzotop08-21",
-    "clr1": "#ff6b9d",
-    "clr2": "#f472b6",
-    "offerBadge": true,
-    "importedAt": "2026-11-23T20:03:07.404209",
-    "status": "published"
-  },
-  {
-    "id": "scarpe-B09TZFVGLH",
-    "asin": "B09TZFVGLH",
-    "name": "Ballerine Donna Colorate Comfort Flat",
-    "category": "scarpe",
-    "price": 18.99,
-    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B09TZFVGLH&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
-    "amazonLink": "https://www.amazon.it/dp/B09TZFVGLH?tag=prezzotop08-21",
-    "clr1": "#ff6b9d",
-    "clr2": "#f472b6",
-    "offerBadge": true,
-    "importedAt": "2026-11-23T20:03:09.090672",
     "status": "published"
   }
 ];
