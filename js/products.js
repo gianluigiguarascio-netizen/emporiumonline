@@ -1,10 +1,80 @@
 // EmporiumOnline - Catalogo Prodotti
-// Aggiornato automaticamente il 19/12/2026 14:00
+// Aggiornato automaticamente il 20/12/2026 14:18
 // NON modificare manualmente - generato da agent_products.py
 
 window.AMAZON_TAG = "prezzotop08-21";
 
 window.products = [
+  {
+    "id": "accessori-B0FCRT88KL",
+    "asin": "B0FCRT88KL",
+    "name": "18 Pezzi Fasce per Capelli, Sportiva Fascia Capelli, Fascia Colorato Capelli Donna, Headband Unisex, Fascette Antiscivol",
+    "category": "accessori",
+    "price": null,
+    "image": "https://m.media-amazon.com/images/I/41E9CRIysYL._AC_SX500_.jpg",
+    "amazonLink": "https://www.amazon.it/dp/B0FCRT88KL?tag=prezzotop08-21",
+    "clr1": "#34d399",
+    "clr2": "#2dd4bf",
+    "offerBadge": true,
+    "importedAt": "2026-12-20T14:17:02.079041",
+    "status": "published"
+  },
+  {
+    "id": "accessori-B0BVM1WHNL",
+    "asin": "B0BVM1WHNL",
+    "name": "DERAYEE Fascia Elastica Capelli,12 Pezzi Fasce Capelli Yoga Donne in Cotone",
+    "category": "accessori",
+    "price": null,
+    "image": "https://m.media-amazon.com/images/I/41VfMy78H0L._AC_SX500_.jpg",
+    "amazonLink": "https://www.amazon.it/dp/B0BVM1WHNL?tag=prezzotop08-21",
+    "clr1": "#34d399",
+    "clr2": "#2dd4bf",
+    "offerBadge": true,
+    "importedAt": "2026-12-20T14:17:06.859728",
+    "status": "published"
+  },
+  {
+    "id": "scarpe-B0CF4XWKNQ",
+    "asin": "B0CF4XWKNQ",
+    "name": "Espadrillas Donna Colorate Corda Estate",
+    "category": "scarpe",
+    "price": 23.99,
+    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0CF4XWKNQ&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
+    "amazonLink": "https://www.amazon.it/dp/B0CF4XWKNQ?tag=prezzotop08-21",
+    "clr1": "#ff6b9d",
+    "clr2": "#f472b6",
+    "offerBadge": true,
+    "importedAt": "2026-12-20T14:18:12.868302",
+    "status": "published"
+  },
+  {
+    "id": "scarpe-B0CF9LYKWQ",
+    "asin": "B0CF9LYKWQ",
+    "name": "Sneakers Platform Donna Arcobaleno",
+    "category": "scarpe",
+    "price": 34.99,
+    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0CF9LYKWQ&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
+    "amazonLink": "https://www.amazon.it/dp/B0CF9LYKWQ?tag=prezzotop08-21",
+    "clr1": "#ff6b9d",
+    "clr2": "#f472b6",
+    "offerBadge": true,
+    "importedAt": "2026-12-20T14:18:15.153691",
+    "status": "published"
+  },
+  {
+    "id": "beauty-B0BWKQXPNR",
+    "asin": "B0BWKQXPNR",
+    "name": "Glitter Viso Corpo Colorati Festival Make Up",
+    "category": "beauty",
+    "price": 7.99,
+    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0BWKQXPNR&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
+    "amazonLink": "https://www.amazon.it/dp/B0BWKQXPNR?tag=prezzotop08-21",
+    "clr1": "#f472b6",
+    "clr2": "#ec4899",
+    "offerBadge": true,
+    "importedAt": "2026-12-20T14:18:17.175429",
+    "status": "published"
+  },
   {
     "id": "scarpe-B0BXQ7NKLP",
     "asin": "B0BXQ7NKLP",
@@ -1333,76 +1403,6 @@ window.products = [
     "clr2": "#f472b6",
     "offerBadge": true,
     "importedAt": "2026-11-30T21:10:04.487637",
-    "status": "published"
-  },
-  {
-    "id": "gadget-B0CN5XQKPL",
-    "asin": "B0CN5XQKPL",
-    "name": "Hub USB Colorato 7 Porte Arcobaleno",
-    "category": "gadget",
-    "price": 17.99,
-    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0CN5XQKPL&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
-    "amazonLink": "https://www.amazon.it/dp/B0CN5XQKPL?tag=prezzotop08-21",
-    "clr1": "#fb923c",
-    "clr2": "#f97316",
-    "offerBadge": true,
-    "importedAt": "2026-11-29T16:53:20.056681",
-    "status": "published"
-  },
-  {
-    "id": "casa-B0B8VK3LHF",
-    "asin": "B0B8VK3LHF",
-    "name": "Cuscino Colorato Arcobaleno Divano Decorativo",
-    "category": "casa",
-    "price": 14.99,
-    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0B8VK3LHF&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
-    "amazonLink": "https://www.amazon.it/dp/B0B8VK3LHF?tag=prezzotop08-21",
-    "clr1": "#38bdf8",
-    "clr2": "#06b6d4",
-    "offerBadge": true,
-    "importedAt": "2026-11-29T16:53:21.384181",
-    "status": "published"
-  },
-  {
-    "id": "casa-B09X6RKRPW",
-    "asin": "B09X6RKRPW",
-    "name": "Elefante Graffiti Colorato Decorazione Casa",
-    "category": "casa",
-    "price": 24.99,
-    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B09X6RKRPW&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
-    "amazonLink": "https://www.amazon.it/dp/B09X6RKRPW?tag=prezzotop08-21",
-    "clr1": "#38bdf8",
-    "clr2": "#06b6d4",
-    "offerBadge": true,
-    "importedAt": "2026-11-29T16:53:24.276886",
-    "status": "published"
-  },
-  {
-    "id": "borse-B0CL7KQFXR",
-    "asin": "B0CL7KQFXR",
-    "name": "Clutch Colorata Satin Sera Donna",
-    "category": "borse",
-    "price": 17.99,
-    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0CL7KQFXR&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
-    "amazonLink": "https://www.amazon.it/dp/B0CL7KQFXR?tag=prezzotop08-21",
-    "clr1": "#fbbf24",
-    "clr2": "#fb923c",
-    "offerBadge": true,
-    "importedAt": "2026-11-29T16:53:25.706176",
-    "status": "published"
-  },
-  {
-    "id": "gadget-B0BHGXK1FZ",
-    "asin": "B0BHGXK1FZ",
-    "name": "Cover Colorata iPhone Arcobaleno Antiurto",
-    "category": "gadget",
-    "price": 8.99,
-    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0BHGXK1FZ&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
-    "amazonLink": "https://www.amazon.it/dp/B0BHGXK1FZ?tag=prezzotop08-21",
-    "clr1": "#fb923c",
-    "clr2": "#f97316",
-    "offerBadge": true,
-    "importedAt": "2026-11-29T16:53:27.467433",
     "status": "published"
   }
 ];
