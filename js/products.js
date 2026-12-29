@@ -1,10 +1,80 @@
 // EmporiumOnline - Catalogo Prodotti
-// Aggiornato automaticamente il 28/12/2026 18:52
+// Aggiornato automaticamente il 29/12/2026 16:24
 // NON modificare manualmente - generato da agent_products.py
 
 window.AMAZON_TAG = "prezzotop08-21";
 
 window.products = [
+  {
+    "id": "scarpe-B0HXQH7WJS",
+    "asin": "B0HXQH7WJS",
+    "name": "Stivali invernali da donna colorati e soffici, punta rotonda, suola piatta",
+    "category": "scarpe",
+    "price": 35.12,
+    "image": "https://m.media-amazon.com/images/I/41CQRYHqV8L._AC_SX500_.jpg",
+    "amazonLink": "https://www.amazon.it/dp/B0HXQH7WJS?tag=prezzotop08-21",
+    "clr1": "#ff6b9d",
+    "clr2": "#f472b6",
+    "offerBadge": true,
+    "importedAt": "2026-12-29T16:23:23.919175",
+    "status": "published"
+  },
+  {
+    "id": "borse-B0BSGVWQCX",
+    "asin": "B0BSGVWQCX",
+    "name": "527 Sandali sportivi donna Scarpe da donna, sandali piatti traspiranti, sandali morbidi alla moda per le scarpe da spiag",
+    "category": "borse",
+    "price": 16.99,
+    "image": "https://m.media-amazon.com/images/I/41fL7hJrWOL._AC_SX500_.jpg",
+    "amazonLink": "https://www.amazon.it/dp/B0BSGVWQCX?tag=prezzotop08-21",
+    "clr1": "#fbbf24",
+    "clr2": "#fb923c",
+    "offerBadge": true,
+    "importedAt": "2026-12-29T16:24:34.249362",
+    "status": "published"
+  },
+  {
+    "id": "gadget-B0BHGXK1FZ",
+    "asin": "B0BHGXK1FZ",
+    "name": "Cover Colorata iPhone Arcobaleno Antiurto",
+    "category": "gadget",
+    "price": 8.99,
+    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0BHGXK1FZ&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
+    "amazonLink": "https://www.amazon.it/dp/B0BHGXK1FZ?tag=prezzotop08-21",
+    "clr1": "#fb923c",
+    "clr2": "#f97316",
+    "offerBadge": true,
+    "importedAt": "2026-12-29T16:24:35.760653",
+    "status": "published"
+  },
+  {
+    "id": "gadget-B0CKN4XQPL",
+    "asin": "B0CKN4XQPL",
+    "name": "Cuffie Wireless Colorate Over Ear Pieghevoli",
+    "category": "gadget",
+    "price": 24.99,
+    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0CKN4XQPL&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
+    "amazonLink": "https://www.amazon.it/dp/B0CKN4XQPL?tag=prezzotop08-21",
+    "clr1": "#fb923c",
+    "clr2": "#f97316",
+    "offerBadge": true,
+    "importedAt": "2026-12-29T16:24:37.161578",
+    "status": "published"
+  },
+  {
+    "id": "idee-regalo-B0BQX4WKLP",
+    "asin": "B0BQX4WKLP",
+    "name": "Libro da Colorare Adulti Antistress Mandala",
+    "category": "idee-regalo",
+    "price": 8.99,
+    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0BQX4WKLP&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
+    "amazonLink": "https://www.amazon.it/dp/B0BQX4WKLP?tag=prezzotop08-21",
+    "clr1": "#34d399",
+    "clr2": "#a78bfa",
+    "offerBadge": true,
+    "importedAt": "2026-12-29T16:24:39.368479",
+    "status": "published"
+  },
   {
     "id": "casa-B0CL2DKYQM",
     "asin": "B0CL2DKYQM",
@@ -1333,76 +1403,6 @@ window.products = [
     "clr2": "#818cf8",
     "offerBadge": true,
     "importedAt": "2026-12-11T01:24:19.269081",
-    "status": "published"
-  },
-  {
-    "id": "idee-regalo-B0CN3XQKPL",
-    "asin": "B0CN3XQKPL",
-    "name": "Gioco da Tavolo Colorato Famiglia Divertente",
-    "category": "idee-regalo",
-    "price": 19.99,
-    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0CN3XQKPL&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
-    "amazonLink": "https://www.amazon.it/dp/B0CN3XQKPL?tag=prezzotop08-21",
-    "clr1": "#34d399",
-    "clr2": "#a78bfa",
-    "offerBadge": true,
-    "importedAt": "2026-12-09T23:19:36.107040",
-    "status": "published"
-  },
-  {
-    "id": "idee-regalo-B0CXKQWNPL",
-    "asin": "B0CXKQWNPL",
-    "name": "Set Regalo Colorato Donna Cura Corpo SPA",
-    "category": "idee-regalo",
-    "price": 19.99,
-    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0CXKQWNPL&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
-    "amazonLink": "https://www.amazon.it/dp/B0CXKQWNPL?tag=prezzotop08-21",
-    "clr1": "#34d399",
-    "clr2": "#a78bfa",
-    "offerBadge": true,
-    "importedAt": "2026-12-09T23:19:37.969158",
-    "status": "published"
-  },
-  {
-    "id": "abbigliamento-B0D3MKQX7P",
-    "asin": "B0D3MKQX7P",
-    "name": "Vestito Donna Floreale Colorato Maniche Lunghe",
-    "category": "abbigliamento",
-    "price": 25.99,
-    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0D3MKQX7P&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
-    "amazonLink": "https://www.amazon.it/dp/B0D3MKQX7P?tag=prezzotop08-21",
-    "clr1": "#a78bfa",
-    "clr2": "#818cf8",
-    "offerBadge": true,
-    "importedAt": "2026-12-09T23:19:39.225920",
-    "status": "published"
-  },
-  {
-    "id": "casa-B0BX7QNKLP",
-    "asin": "B0BX7QNKLP",
-    "name": "Piatto Piano Colorato Ceramica Set 4 Pezzi",
-    "category": "casa",
-    "price": 29.99,
-    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0BX7QNKLP&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
-    "amazonLink": "https://www.amazon.it/dp/B0BX7QNKLP?tag=prezzotop08-21",
-    "clr1": "#38bdf8",
-    "clr2": "#06b6d4",
-    "offerBadge": true,
-    "importedAt": "2026-12-09T23:19:40.593998",
-    "status": "published"
-  },
-  {
-    "id": "casa-B0CF5QWKPN",
-    "asin": "B0CF5QWKPN",
-    "name": "Stampa Arte Colorata Astratta Quadro Camera",
-    "category": "casa",
-    "price": 14.99,
-    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0CF5QWKPN&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
-    "amazonLink": "https://www.amazon.it/dp/B0CF5QWKPN?tag=prezzotop08-21",
-    "clr1": "#38bdf8",
-    "clr2": "#06b6d4",
-    "offerBadge": true,
-    "importedAt": "2026-12-09T23:19:42.416145",
     "status": "published"
   }
 ];
