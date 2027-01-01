@@ -1,10 +1,80 @@
 // EmporiumOnline - Catalogo Prodotti
-// Aggiornato automaticamente il 31/12/2026 16:14
+// Aggiornato automaticamente il 01/01/2027 16:32
 // NON modificare manualmente - generato da agent_products.py
 
 window.AMAZON_TAG = "prezzotop08-21";
 
 window.products = [
+  {
+    "id": "scarpe-B0CXNQ7KPL",
+    "asin": "B0CXNQ7KPL",
+    "name": "Mocassini Donna Colorati Comfort Loafer",
+    "category": "scarpe",
+    "price": 28.99,
+    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0CXNQ7KPL&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
+    "amazonLink": "https://www.amazon.it/dp/B0CXNQ7KPL?tag=prezzotop08-21",
+    "clr1": "#ff6b9d",
+    "clr2": "#f472b6",
+    "offerBadge": true,
+    "importedAt": "2027-01-01T16:32:07.535425",
+    "status": "published"
+  },
+  {
+    "id": "borse-B0CW5XNKQL",
+    "asin": "B0CW5XNKQL",
+    "name": "Coprisedili per Jaguar per XF per F-Pace per E-Pace per I-Pace per X-Type XE XJ XK Coprisedile Auto Tutti I Modelli di A",
+    "category": "borse",
+    "price": 26.99,
+    "image": "https://m.media-amazon.com/images/I/41bjr+dR+yL._AC_SX500_.jpg",
+    "amazonLink": "https://www.amazon.it/dp/B0CW5XNKQL?tag=prezzotop08-21",
+    "clr1": "#fbbf24",
+    "clr2": "#fb923c",
+    "offerBadge": true,
+    "importedAt": "2027-01-01T16:32:09.692501",
+    "status": "published"
+  },
+  {
+    "id": "abbigliamento-B0CX4QNKLP",
+    "asin": "B0CX4QNKLP",
+    "name": "Blazer Donna Colorato Fantasia Primavera",
+    "category": "abbigliamento",
+    "price": 39.99,
+    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0CX4QNKLP&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
+    "amazonLink": "https://www.amazon.it/dp/B0CX4QNKLP?tag=prezzotop08-21",
+    "clr1": "#a78bfa",
+    "clr2": "#818cf8",
+    "offerBadge": true,
+    "importedAt": "2027-01-01T16:32:10.951337",
+    "status": "published"
+  },
+  {
+    "id": "borse-B0D3NXKQPL",
+    "asin": "B0D3NXKQPL",
+    "name": "Borsa a Mano Donna Colorata Intreccio",
+    "category": "borse",
+    "price": 21.99,
+    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0D3NXKQPL&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
+    "amazonLink": "https://www.amazon.it/dp/B0D3NXKQPL?tag=prezzotop08-21",
+    "clr1": "#fbbf24",
+    "clr2": "#fb923c",
+    "offerBadge": true,
+    "importedAt": "2027-01-01T16:32:12.777129",
+    "status": "published"
+  },
+  {
+    "id": "casa-B0C9HQPLXW",
+    "asin": "B0C9HQPLXW",
+    "name": "Tappeto Colorato Camera Ragazzi Antiscivolo",
+    "category": "casa",
+    "price": 27.99,
+    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0C9HQPLXW&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
+    "amazonLink": "https://www.amazon.it/dp/B0C9HQPLXW?tag=prezzotop08-21",
+    "clr1": "#38bdf8",
+    "clr2": "#06b6d4",
+    "offerBadge": true,
+    "importedAt": "2027-01-01T16:32:14.326749",
+    "status": "published"
+  },
   {
     "id": "abbigliamento-B0B2WK8LNX",
     "asin": "B0B2WK8LNX",
@@ -1333,76 +1403,6 @@ window.products = [
     "clr2": "#2dd4bf",
     "offerBadge": true,
     "importedAt": "2026-12-13T23:41:27.154032",
-    "status": "published"
-  },
-  {
-    "id": "casa-B0CN8XQKPL",
-    "asin": "B0CN8XQKPL",
-    "name": "Organizer Scrivania Colorato Acrilico Arcobaleno",
-    "category": "casa",
-    "price": 18.99,
-    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0CN8XQKPL&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
-    "amazonLink": "https://www.amazon.it/dp/B0CN8XQKPL?tag=prezzotop08-21",
-    "clr1": "#38bdf8",
-    "clr2": "#06b6d4",
-    "offerBadge": true,
-    "importedAt": "2026-12-12T23:56:51.014482",
-    "status": "published"
-  },
-  {
-    "id": "accessori-B0C8NQ9LVX",
-    "asin": "B0C8NQ9LVX",
-    "name": "Fascia Capelli Colorata Floreale Donna",
-    "category": "accessori",
-    "price": 5.99,
-    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0C8NQ9LVX&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
-    "amazonLink": "https://www.amazon.it/dp/B0C8NQ9LVX?tag=prezzotop08-21",
-    "clr1": "#34d399",
-    "clr2": "#2dd4bf",
-    "offerBadge": true,
-    "importedAt": "2026-12-12T23:56:52.410687",
-    "status": "published"
-  },
-  {
-    "id": "scarpe-B0B3WRBQB7",
-    "asin": "B0B3WRBQB7",
-    "name": "Castamere Donna Basso Gattini Tacco Heel a Punta Cinturino alla Caviglia Pumps Cute Dress Two-Piece Fibbia Sandali 3.5 C",
-    "category": "scarpe",
-    "price": 75.85,
-    "image": "https://m.media-amazon.com/images/I/41QMuevOEtL._AC_SX500_.jpg",
-    "amazonLink": "https://www.amazon.it/dp/B0B3WRBQB7?tag=prezzotop08-21",
-    "clr1": "#ff6b9d",
-    "clr2": "#f472b6",
-    "offerBadge": true,
-    "importedAt": "2026-12-12T23:56:55.765585",
-    "status": "published"
-  },
-  {
-    "id": "gadget-B0CW7XNKQL",
-    "asin": "B0CW7XNKQL",
-    "name": "Altoparlante Bluetooth Colorato Waterproof",
-    "category": "gadget",
-    "price": 22.99,
-    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0CW7XNKQL&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
-    "amazonLink": "https://www.amazon.it/dp/B0CW7XNKQL?tag=prezzotop08-21",
-    "clr1": "#fb923c",
-    "clr2": "#f97316",
-    "offerBadge": true,
-    "importedAt": "2026-12-12T23:56:57.394365",
-    "status": "published"
-  },
-  {
-    "id": "idee-regalo-B0CL7XKQNP",
-    "asin": "B0CL7XKQNP",
-    "name": "Candele Colorate Aromatiche Set Regalo 6 Pz",
-    "category": "idee-regalo",
-    "price": 16.99,
-    "image": "https://ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B0CL7XKQNP&Format=_SL300_&ID=AsinImage&MarketPlace=IT&ServiceVersion=20070822&WS=1&tag=prezzotop08-21",
-    "amazonLink": "https://www.amazon.it/dp/B0CL7XKQNP?tag=prezzotop08-21",
-    "clr1": "#34d399",
-    "clr2": "#a78bfa",
-    "offerBadge": true,
-    "importedAt": "2026-12-12T23:56:59.488199",
     "status": "published"
   }
 ];
